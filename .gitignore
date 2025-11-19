@@ -1,0 +1,21 @@
+# Carpetas generadas por compilación
+/out/
+/bin/
+
+# Archivos compilados
+*.class
+
+# Archivos empaquetados
+*.jar
+*.war
+*.ear
+
+# Archivos de logs
+*.log
+
+# Configuración de VS Code
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
